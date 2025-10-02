@@ -1,0 +1,18 @@
+{
+  "name": "rick-and-morty-box-game",
+  "version": "1.0.0",
+  "description": "A provably fair box game between Rick and Morty",
+  "main": "randm.js",
+  "bin": {
+    "randm": "./randm.js"
+  },
+  "scripts": {
+    "start": "node randm.js"
+  },
+  "keywords": ["game", "probability", "cryptography", "monty-hall"],
+  "author": "Your Name",
+  "license": "MIT",
+  "engines": {
+    "node": ">=12.0.0"
+  }
+}
